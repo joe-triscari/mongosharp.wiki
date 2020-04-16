@@ -16,5 +16,8 @@ Before you can write a LINQ query you will need to associate a C# POCO model so 
 4. Make sure the proper Root Class was defaulted for you or choose the correct one. If multiple classes are generate MongoSharp needs to know the root class of the document.
 5. Validate your model code and click Save & Close.
 6. At this point your collection icon should turn from red to blue. You are now ready to start writing LINQ queries.
+
+**Note**: For complex queries you have the option to copy & paste your model code directly into the editor.
+
 ### Writing your first query
 
