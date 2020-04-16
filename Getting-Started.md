@@ -19,5 +19,7 @@ Before you can write a LINQ query you will need to associate a C# POCO model so 
 
 **Note**: For complex queries you have the option to copy & paste your model code directly into the editor.
 
+**Note**: MongoSharp does have support for executing JSON queries in which case a model is not required. The result will always be a BsonDocument.
+
 ### Writing your first query
 
