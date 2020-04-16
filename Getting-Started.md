@@ -21,6 +21,7 @@ Before you can write a LINQ query you will need to associate a C# POCO model so 
 
 ![Edit Model](https://github.com/joe-triscari/mongosharp/blob/master/help/img/Edit-Model.png)
 ![Auto Generate Model](https://github.com/joe-triscari/mongosharp/blob/master/help/img/Auto-Gen-Model.png)
+_The above collection was created using the [bios example collection](https://docs.mongodb.com/manual/reference/bios-example-collection/). The generated classes resulted in two errors that required manual correction. 1) The class name "award" had to be renamed to "rewards". 2) The _id field needed to be changed from ObjectId to BsonValue because it contains both object ids and integer values._
 
 **Note**: For complex queries you have the option to copy & paste your model code directly into the editor.
 
