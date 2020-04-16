@@ -19,6 +19,9 @@ Before you can write a LINQ query you will need to associate a C# POCO model so 
 5. Validate your model code and click Save & Close.
 6. At this point your collection icon should turn from red to blue. You are now ready to start writing LINQ queries.
 
+![Edit Model](https://github.com/joe-triscari/mongosharp/blob/master/help/img/Edit-Model.png)
+![Auto Generate Model](https://github.com/joe-triscari/mongosharp/blob/master/help/img/Auto-Gen-Model.png)
+
 **Note**: For complex queries you have the option to copy & paste your model code directly into the editor.
 
 **Note**: MongoSharp does have support for executing JSON queries in which case a model is not required. The result will always be a BsonDocument.
