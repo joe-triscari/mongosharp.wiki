@@ -40,3 +40,7 @@ You can now execute the default query which will dump the first 200 documents fr
 After your query successfully executes you can view the results in a table view, tree view and JSON view. The table view is the default but this can be changed in the Preferences.
 
 ## Mode
+
+By default the editor will be in **C# Query** mode which allows you to focus on writing a single LINQ query. MongoSharp will handle executing this query and dumping out the results.
+
+You have the full power of C# at your disposal so you can switch to **C# Statements** mode and start writing more complex C# code. In this mode you pass results to the Dump() method to view them in a Results tab. You can also call Dump multiple times which will create multiple Results tabs.
