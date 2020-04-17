@@ -46,3 +46,9 @@ By default the editor will be in **C# Query** mode which allows you to focus on 
 You have the full power of C# at your disposal so you can switch to **C# Statements** mode and start writing more complex C# code. In this mode you pass results to the Dump() method to view them in a Results tab. You can also call Dump multiple times which will create multiple Results tabs.
 
 ![Statements Mode](https://github.com/joe-triscari/mongosharp/blob/master/help/img/statement-mode.png)
+
+# Additional Features
+
+### Code Snippets
+
+More to come...
