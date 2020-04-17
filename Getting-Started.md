@@ -27,7 +27,7 @@ _The above collection was created using the [bios example collection](https://do
 
 **Note**: MongoSharp does have support for executing JSON queries in which case a model is not required. The result will always be a BsonDocument.
 
-### Writing your first query
+# Writing your first query
 
 The simplest way to open a new editor is to drag and drop from the collection icon to the editor area.
 
