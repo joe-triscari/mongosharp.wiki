@@ -8,7 +8,7 @@ As with most query tools the first step is to add a new connection.
 2. Test your connection then click Save.
 3. Once your new connection is added to the tree view you can expand it to see all your collections.
 
-### Specifying your schema for a collection
+### Specifying the schema for a collection
 
 Before you can write a LINQ query you will need to associate a C# POCO model to your collection so that it is strongly typed.
 
