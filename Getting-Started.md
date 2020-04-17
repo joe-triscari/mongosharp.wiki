@@ -35,4 +35,8 @@ The simplest way to open a new editor is to drag and drop from the collection ic
 
 You can now execute the default query which will dump the first 200 documents from the collection.
 
+## Results View
+
+After your query successfully executes you can view the results in a table view, tree view and JSON view. The table view is the default but this can be changed in the Preferences.
+
 ## Mode
