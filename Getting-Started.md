@@ -1,4 +1,4 @@
-### Add a new connection
+# Add a new connection
 
 As with most query tools the first step is to add a new connection. 
 
@@ -8,7 +8,7 @@ As with most query tools the first step is to add a new connection.
 2. Test your connection then click Save.
 3. Once your new connection is added to the tree view you can expand it to see all your collections.
 
-### Specifying the schema for a collection
+# Specifying the schema for a collection
 
 Before you can write a LINQ query you will need to associate a C# POCO model to your collection so that it is strongly typed.
 
@@ -32,3 +32,7 @@ _The above collection was created using the [bios example collection](https://do
 The simplest way to open a new editor is to drag and drop from the collection icon to the editor area.
 
 ![Drag & Drop Open Editor](https://github.com/joe-triscari/mongosharp/blob/master/help/img/Open-editor-drag-drop.gif)
+
+You can now execute the default query which will dump the first 200 documents from the collection.
+
+## Mode
