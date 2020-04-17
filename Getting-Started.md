@@ -29,3 +29,6 @@ _The above collection was created using the [bios example collection](https://do
 
 ### Writing your first query
 
+The simplest way to open a new editor is to drag and drop from the collection icon to the editor area.
+
+![Drag & Drop Open Editor](https://github.com/joe-triscari/mongosharp/blob/master/help/img/Open-editor-drag-drop.gif)
