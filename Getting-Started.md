@@ -5,7 +5,7 @@ As with most query tools the first step is to add a new connection.
 ![Add Connection](https://github.com/joe-triscari/mongosharp/blob/master/help/img/Add-Connection.png)
 
 1. In the Connection Browser pane click **Add Connection** and fill in all the relevant information
-2. **Test **your connection then click **Save**.
+2. **Test** your connection then click **Save**.
 3. Once your new connection is added to the tree view you can expand it to see all your collections.
 
 # Specifying the schema for a collection
