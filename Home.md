@@ -6,4 +6,5 @@ MongoSharp is a homebrew query tool for MongoDB which I started back in 2016 dur
 
 MongoSharp is not feature complete or bug free by any stretch of the imagination but I happily use it for all my querying needs. Admittedly, you could do a lot of the same querying in LINQPad which already has most of the dynamic code features I desire for MongoSharp. However, MongoSharp is OpenSource and dedicated to being a MongoDB query tool so I believe it has a lot of potential if others are interested in contributing to this project. 
 
+Thanks for visiting and if you are interested in learning more check out the Getting Started page below:
 [Getting Started](https://github.com/joe-triscari/mongosharp/wiki/Getting-Started)
